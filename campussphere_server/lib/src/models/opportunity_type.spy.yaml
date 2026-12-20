@@ -1,0 +1,6 @@
+enum: OpportunityType
+values:
+  - hackathon
+  - competition
+  - internship
+  - workshop

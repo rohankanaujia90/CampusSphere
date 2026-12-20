@@ -1,0 +1,7 @@
+### Development stage of a project (part of its Project DNA).
+enum: ProjectStage
+values:
+  - idea
+  - prototype
+  - mvp
+  - launched

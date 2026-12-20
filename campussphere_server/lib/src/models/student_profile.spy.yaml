@@ -1,0 +1,34 @@
+### A student's CampusSphere profile. Sample profiles (seed data for the demo)
+### have no auth user and are marked with [isSample].
+class: StudentProfile
+table: student_profile
+fields:
+  ### The signed-in account this profile belongs to. Null for sample profiles.
+  authUser: module:serverpod_auth_core:AuthUser?, relation(optional, onDelete=Cascade)
+  fullName: String
+  college: String
+  department: String
+  ### Academic year, 1-5.
+  year: int
+  bio: String, default=''
+  ### Self-reported skills, e.g. "Flutter", "Python".
+  skills: List<String>
+  interests: List<String>
+  ### Key of a career track from the CareerCompass catalog, e.g. "sde".
+  careerGoal: String?
+  ### Hours per week the student can spend on projects and learning.
+  weeklyHours: int, default=6
+  githubUrl: String?
+  leetcodeUrl: String?
+  codechefUrl: String?
+  linkedinUrl: String?
+  ### True when the student agreed that the links above may be shown and used
+  ### as (unverified) signals in their assessment.
+  linksConsent: bool, default=false
+  isSample: bool, default=false
+  createdAt: DateTime, default=now
+
+indexes:
+  student_profile_auth_user_idx:
+    fields: authUserId
+    unique: true

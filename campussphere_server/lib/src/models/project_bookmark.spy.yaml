@@ -1,0 +1,11 @@
+class: ProjectBookmark
+table: project_bookmark
+fields:
+  projectId: int, relation(parent=project, onDelete=Cascade)
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+  createdAt: DateTime, default=now
+
+indexes:
+  project_bookmark_unique_idx:
+    fields: projectId, profileId
+    unique: true

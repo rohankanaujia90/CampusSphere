@@ -1,0 +1,7 @@
+class: CategoryAssessment
+fields:
+  key: String
+  title: String
+  ### 0-100: weighted share of this category's criteria that are met.
+  progress: int
+  criteria: List<CriterionView>

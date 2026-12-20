@@ -1,0 +1,12 @@
+class: ProjectComment
+table: project_comment
+fields:
+  projectId: int, relation(parent=project, onDelete=Cascade)
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+  authorName: String
+  text: String
+  createdAt: DateTime, default=now
+
+indexes:
+  project_comment_project_idx:
+    fields: projectId

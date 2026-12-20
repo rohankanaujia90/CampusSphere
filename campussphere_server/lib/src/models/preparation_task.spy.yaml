@@ -1,0 +1,16 @@
+### One step of a Deadline Intelligence preparation plan.
+class: PreparationTask
+table: preparation_task
+fields:
+  savedOpportunityId: int, relation(parent=saved_opportunity, onDelete=Cascade)
+  ### planning, registration, prototype, testing, docs, demo or submit.
+  kind: String
+  title: String
+  sortOrder: int
+  dueDate: DateTime
+  completed: bool, default=false
+  completedAt: DateTime?
+
+indexes:
+  preparation_task_saved_idx:
+    fields: savedOpportunityId

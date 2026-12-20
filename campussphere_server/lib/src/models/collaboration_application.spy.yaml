@@ -1,0 +1,15 @@
+class: CollaborationApplication
+table: collaboration_application
+fields:
+  vacancyId: int, relation(parent=project_vacancy, onDelete=Cascade)
+  applicantId: int, relation(parent=student_profile, onDelete=Cascade)
+  message: String
+  portfolioUrl: String?
+  status: ApplicationStatus, default=pending
+  createdAt: DateTime, default=now
+  decidedAt: DateTime?
+
+indexes:
+  collaboration_application_unique_idx:
+    fields: vacancyId, applicantId
+    unique: true

@@ -1,0 +1,30 @@
+### A student project, including its Project DNA (stack, stage, skills,
+### commitment) used for matching.
+class: Project
+table: project
+fields:
+  ownerId: int, relation(parent=student_profile, onDelete=Cascade)
+  title: String
+  tagline: String
+  description: String
+  ### One of: AI/ML, Web, App, Cybersecurity, CP, Other.
+  category: String
+  techStack: List<String>
+  requiredSkills: List<String>
+  stage: ProjectStage
+  teamSize: int, default=1
+  weeklyCommitmentHours: int, default=5
+  ### Kinds of contributions welcome, e.g. "UI development", "Testing".
+  contributionTypes: List<String>
+  repoUrl: String?
+  demoUrl: String?
+  ### Index into the app's cover palette, used for the feed card visuals.
+  coverStyle: int, default=0
+  likeCount: int, default=0
+  commentCount: int, default=0
+  isSample: bool, default=false
+  createdAt: DateTime, default=now
+
+indexes:
+  project_owner_idx:
+    fields: ownerId

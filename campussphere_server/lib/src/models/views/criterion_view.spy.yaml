@@ -1,0 +1,10 @@
+### One rubric criterion of a career track and whether it is met.
+class: CriterionView
+fields:
+  key: String
+  label: String
+  weight: int
+  met: bool
+  source: EvidenceSource?
+  ### What satisfied the criterion, e.g. "You listed Python".
+  evidence: String?

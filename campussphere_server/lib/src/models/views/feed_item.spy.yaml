@@ -1,0 +1,9 @@
+class: FeedItem
+fields:
+  project: Project
+  ownerName: String
+  ownerYear: int
+  isLiked: bool
+  isBookmarked: bool
+  openRoleCount: int
+  match: MatchResult

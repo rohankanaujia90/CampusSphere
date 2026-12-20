@@ -1,0 +1,9 @@
+### How trustworthy a piece of career evidence is.
+### verified: confirmed by someone else (e.g. a project owner accepted the student).
+### selfReported: declared or checked off by the student.
+### inferred: suggested by indirect signals (e.g. a linked coding profile), not checked.
+enum: EvidenceSource
+values:
+  - verified
+  - selfReported
+  - inferred

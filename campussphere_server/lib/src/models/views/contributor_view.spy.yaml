@@ -1,0 +1,8 @@
+class: ContributorView
+fields:
+  contributionId: int
+  profileId: int
+  name: String
+  role: String
+  summary: String?
+  summaryConfirmed: bool

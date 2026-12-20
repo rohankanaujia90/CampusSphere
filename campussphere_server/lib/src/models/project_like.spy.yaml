@@ -1,0 +1,10 @@
+class: ProjectLike
+table: project_like
+fields:
+  projectId: int, relation(parent=project, onDelete=Cascade)
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+
+indexes:
+  project_like_unique_idx:
+    fields: projectId, profileId
+    unique: true

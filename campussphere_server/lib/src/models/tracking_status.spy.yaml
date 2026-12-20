@@ -1,0 +1,6 @@
+### Where a student is with a saved opportunity.
+enum: TrackingStatus
+values:
+  - saved
+  - registered
+  - submitted

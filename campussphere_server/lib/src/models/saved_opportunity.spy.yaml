@@ -1,0 +1,12 @@
+class: SavedOpportunity
+table: saved_opportunity
+fields:
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+  opportunityId: int, relation(parent=opportunity, onDelete=Cascade)
+  status: TrackingStatus, default=saved
+  savedAt: DateTime, default=now
+
+indexes:
+  saved_opportunity_unique_idx:
+    fields: profileId, opportunityId
+    unique: true

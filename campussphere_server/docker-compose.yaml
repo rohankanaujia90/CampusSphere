@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: campussphere
+      POSTGRES_PASSWORD: "AvOm39hHEF1JPu33Zik97khw1jXvPuIr"
+    volumes:
+      - campussphere_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "TkX9a6Qddyxrza9Und8lwPnWbkveMPvn"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: campussphere_test
+      POSTGRES_PASSWORD: "2FShVnwngyUcv_j3xg1TXGIyxKZVqbLA"
+    volumes:
+      - campussphere_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "HB2RhYFnC2bmZTNDHTHSWt2mP8jduUB9"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  campussphere_data:
+  campussphere_test_data:

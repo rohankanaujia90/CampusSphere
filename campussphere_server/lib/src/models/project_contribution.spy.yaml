@@ -1,0 +1,19 @@
+### A student's role on a project. Created when an owner accepts an
+### application, so the membership itself is owner-confirmed. The student can
+### add a [summary] of what they built, which the owner then confirms.
+class: ProjectContribution
+table: project_contribution
+fields:
+  projectId: int, relation(parent=project, onDelete=Cascade)
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+  role: String
+  ### Skills exercised in this role (copied from the vacancy).
+  skills: List<String>
+  summary: String?
+  ### True once the project owner has confirmed [summary].
+  summaryConfirmed: bool, default=false
+  createdAt: DateTime, default=now
+
+indexes:
+  project_contribution_profile_idx:
+    fields: profileId

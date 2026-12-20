@@ -1,0 +1,13 @@
+class: ProjectDetail
+fields:
+  project: Project
+  owner: StudentProfile
+  isOwner: bool
+  isLiked: bool
+  isBookmarked: bool
+  vacancies: List<VacancyView>
+  team: List<ContributorView>
+  comments: List<ProjectComment>
+  ### Other projects sharing technologies with this one: possible
+  ### collaborations, not claims of duplication.
+  relatedProjects: List<FeedItem>

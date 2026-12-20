@@ -1,0 +1,9 @@
+class: OpportunityView
+fields:
+  opportunity: Opportunity
+  saved: SavedOpportunity?
+  match: MatchResult
+  ### Next upcoming deadline and what it is for ("Registration"/"Submission").
+  nextDeadline: DateTime?
+  nextDeadlineLabel: String?
+  daysLeft: int?

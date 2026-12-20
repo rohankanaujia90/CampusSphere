@@ -1,0 +1,24 @@
+### A hackathon, competition, internship or workshop (Opportunity Radar).
+class: Opportunity
+table: opportunity
+fields:
+  title: String
+  organizer: String
+  type: OpportunityType
+  domains: List<String>
+  description: String
+  eligibility: String
+  officialUrl: String?
+  registrationDeadline: DateTime?
+  submissionDeadline: DateTime?
+  ### "Online", "Offline" or "Hybrid", plus location where relevant.
+  mode: String
+  teamSizeMin: int, default=1
+  teamSizeMax: int, default=1
+  requiredSkills: List<String>
+  ### Submission items the organizer asks for, e.g. "Demo video".
+  deliverables: List<String>
+  ### Sample listings carry illustrative dates for the demo; the app tells
+  ### students to confirm details on the official site.
+  isSample: bool, default=false
+  createdAt: DateTime, default=now

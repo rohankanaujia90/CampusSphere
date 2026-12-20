@@ -1,0 +1,11 @@
+class: VacancyView
+fields:
+  vacancy: ProjectVacancy
+  projectTitle: String
+  projectCategory: String
+  projectIsSample: bool
+  ownerName: String
+  isMine: bool
+  applicantCount: int
+  myApplicationStatus: ApplicationStatus?
+  match: MatchResult

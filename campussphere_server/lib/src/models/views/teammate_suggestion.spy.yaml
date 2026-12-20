@@ -1,0 +1,6 @@
+class: TeammateSuggestion
+fields:
+  profileId: int
+  name: String
+  year: int
+  matchingSkills: List<String>

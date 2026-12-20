@@ -1,0 +1,6 @@
+class: ProfileView
+fields:
+  profile: StudentProfile
+  isMe: bool
+  projects: List<Project>
+  contributions: List<ContributionView>

@@ -1,0 +1,23 @@
+### One item of a student's CareerCompass roadmap.
+class: RoadmapTask
+table: roadmap_task
+fields:
+  profileId: int, relation(parent=student_profile, onDelete=Cascade)
+  trackKey: String
+  ### Key of the skill category this task builds, e.g. "dsa".
+  categoryKey: String
+  ### Key of the rubric criterion this task satisfies when completed.
+  criterionKey: String
+  title: String
+  detail: String
+  ### Day of the roadmap (0 = first day) the task is scheduled for.
+  dayIndex: int
+  estimatedMinutes: int
+  ### "learn" for study tasks, "build" for tasks done on a real project.
+  kind: String, default='learn'
+  completed: bool, default=false
+  completedAt: DateTime?
+
+indexes:
+  roadmap_task_profile_idx:
+    fields: profileId

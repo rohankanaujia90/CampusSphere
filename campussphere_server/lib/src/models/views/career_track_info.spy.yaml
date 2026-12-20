@@ -1,0 +1,6 @@
+class: CareerTrackInfo
+fields:
+  key: String
+  title: String
+  description: String
+  focusSkills: List<String>

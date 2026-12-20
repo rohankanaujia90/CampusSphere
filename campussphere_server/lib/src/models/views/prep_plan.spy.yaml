@@ -1,0 +1,11 @@
+### A saved opportunity with its Deadline Intelligence plan.
+class: PrepPlan
+fields:
+  view: OpportunityView
+  tasks: List<PreparationTask>
+  nextTask: PreparationTask?
+  ### Why [nextTask] is the priority right now.
+  nextTaskReason: String?
+  overdueCount: int
+  completedCount: int
+  teammates: List<TeammateSuggestion>

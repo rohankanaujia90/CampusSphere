@@ -1,0 +1,6 @@
+class: ContributionView
+fields:
+  contribution: ProjectContribution
+  projectTitle: String
+  projectIsSample: bool
+  isProjectOwner: bool

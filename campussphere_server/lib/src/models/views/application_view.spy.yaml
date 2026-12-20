@@ -1,0 +1,11 @@
+class: ApplicationView
+fields:
+  application: CollaborationApplication
+  vacancyRole: String
+  projectId: int
+  projectTitle: String
+  projectIsSample: bool
+  applicantName: String
+  applicantYear: int
+  applicantSkills: List<String>
+  match: MatchResult

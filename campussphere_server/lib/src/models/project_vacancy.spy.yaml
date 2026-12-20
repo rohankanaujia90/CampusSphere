@@ -1,0 +1,20 @@
+### An open role on a project (TeamUp).
+class: ProjectVacancy
+table: project_vacancy
+fields:
+  projectId: int, relation(parent=project, onDelete=Cascade)
+  ### e.g. "Flutter developer", "UI/UX designer".
+  role: String
+  responsibilities: String
+  requiredSkills: List<String>
+  niceToHaveSkills: List<String>
+  hoursPerWeek: int, default=5
+  durationWeeks: int, default=8
+  ### Whether students still learning the required skills are welcome.
+  openToLearners: bool, default=true
+  status: VacancyStatus, default=open
+  createdAt: DateTime, default=now
+
+indexes:
+  project_vacancy_project_idx:
+    fields: projectId

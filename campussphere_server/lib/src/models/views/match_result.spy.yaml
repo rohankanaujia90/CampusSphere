@@ -1,0 +1,12 @@
+### Explainable compatibility between a student and a role or opportunity.
+class: MatchResult
+fields:
+  ### 0-100, share of the requirements the student already covers.
+  score: int
+  matchedSkills: List<String>
+  missingSkills: List<String>
+  ### Plain-language reasons, e.g. "Fits your 6 h/week availability".
+  reasons: List<String>
+  ### True when the student covers some but not all required skills and the
+  ### role welcomes learners: a chance to grow, not only a fit.
+  isStretch: bool

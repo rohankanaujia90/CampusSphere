@@ -1,0 +1,15 @@
+class: CareerAssessment
+fields:
+  trackKey: String
+  trackTitle: String
+  ### 0-100 progress against the track rubric. Not a hiring probability.
+  overallProgress: int
+  categories: List<CategoryAssessment>
+  verifiedCount: int
+  selfReportedCount: int
+  inferredCount: int
+  gapSkills: List<String>
+  nextTask: RoadmapTask?
+  ### Projects with open roles that exercise the student's gap skills.
+  practiceProjects: List<FeedItem>
+  disclaimer: String

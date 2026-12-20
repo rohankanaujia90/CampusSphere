@@ -1,0 +1,52 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+career:
+  - setGoal:
+  - assessment:
+  - roadmap:
+  - regenerateRoadmap:
+  - setTaskDone:
+opportunity:
+  - list:
+  - save:
+  - unsave:
+  - setStatus:
+  - plan:
+  - setPrepTaskDone:
+  - replan:
+  - tracker:
+profile:
+  - me:
+  - save:
+  - view:
+  - careerTracks:
+  - skillCatalog:
+  - deleteMyData:
+project:
+  - feed:
+  - detail:
+  - create:
+  - toggleLike:
+  - toggleBookmark:
+  - addComment:
+  - bookmarks:
+teamUp:
+  - openRoles:
+  - addVacancy:
+  - setVacancyStatus:
+  - apply:
+  - myApplications:
+  - incomingApplications:
+  - decide:
+  - simulateSampleOwnerDecision:
+  - addContributionSummary:
+  - confirmContribution:
