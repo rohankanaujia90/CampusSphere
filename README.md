@@ -15,7 +15,12 @@ deployable to **Serverpod Cloud**.
 | **Profile** | Evidence-based profile: skills, linked coding profiles (with consent), owner-confirmed contributions |
 
 ## Project layout
+## How Opportunity Radar helps students
 
+Hackathons, competitions, internships and workshops are easy to miss when they are spread across many sites.
+Opportunity Radar lists them in one place and shows how well each one matches a student's skills, with the reasons.
+Saving an opportunity creates a preparation plan with a date for each step.
+"Do this next" then picks the most important task, and the plan can be rebuilt if the student falls behind.
 ```
 campussphere_server/   Serverpod backend (models in lib/src/models, endpoints in lib/src/endpoints, logic in lib/src/logic)
 campussphere_client/   Generated client (do not edit)
